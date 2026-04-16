@@ -1,0 +1,8 @@
+# --- Secrets / environment ---
+.env
+
+# --- Python bytecode / caches ---
+__pycache__/
+
+# --- Virtual environments ---
+.venv/
